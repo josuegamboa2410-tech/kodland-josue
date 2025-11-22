@@ -1,0 +1,10 @@
+meme = {
+            
+             "XD" : "risas"
+             "idk" : "yo nose"}
+
+word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ") 
+ if word in meme.keys():
+     
+ else: 
+     print("otra porfa")
